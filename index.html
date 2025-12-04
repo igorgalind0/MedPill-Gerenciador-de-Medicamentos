@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>MedPill</title>
+  </head>
+  <body>
+    <header class="header container">
+      <div><img src="./img/logo-medpill.svg" alt="" /></div>
+      <h1>Painel de Controle</h1>
+      <span class="status">Conectado <span class="element-status"></span></span>
+    </header>
+
+    <section class="info container">
+      <ul class="infos">
+        <li>
+          <h1>Último horário</h1>
+          <p>Último remédio tomado</p>
+          <img src="" alt="" />
+          <span>--:--</span>
+        </li>
+        <li class="destaque">
+          <h1>Próximo horário</h1>
+          <p>Próximo remédio</p>
+          <img src="" alt="" />
+          <span>--:--</span>
+        </li>
+        <li>
+          <h1>Cronômetro</h1>
+          <p>Próximo horário em:</p>
+          <img src="" alt="" />
+          <span>--:--</span>
+        </li>
+        <li>
+          <h1>Remédios tomados</h1>
+          <p>Total de remédios hoje</p>
+          <img src="" alt="" />
+          <span>0/0</span>
+        </li>
+      </ul>
+    </section>
+
+    <main class="dashboard container">
+      <section class="form-container">
+        <h2>Registrar Horário do Remédio</h2>
+        <form id="form-alarme">
+          <div class="form-group">
+            <label for="compartimento">Compartimento</label>
+            <select name="compartimento" id="compartimento">
+              <option value="1">Compartimento 1</option>
+              <option value="2">Compartimento 2</option>
+              <option value="3">Compartimento 3</option>
+              <option value="4">Compartimento 4</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="remedio">Nome do Remédio</label>
+            <input
+              type="text"
+              id="remedio"
+              name="remedio"
+              placeholder="Ex: Paracetamol 500mg"
+              required
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="horario">Horário</label>
+            <input type="time" id="horario" name="horario" required />
+          </div>
+
+          <button type="submit">Salvar Horário</button>
+        </form>
+      </section>
+
+      <section class="visual-container">
+        <div class="compartimentos" id="compartimentosView">
+          <div class="slot" id="slot1">1</div>
+          <div class="slot" id="slot2">2</div>
+          <div class="slot" id="slot3">3</div>
+          <div class="slot" id="slot4">4</div>
+        </div>
+
+        <iframe
+          id="cameraFrame"
+          src="http://192.168.1.182"
+          title="Visualização da Câmera"
+          style="display: none"
+        ></iframe>
+
+        <button id="toggleView" class="toggle-btn">Ver câmera</button>
+      </section>
+    </main>
+
+    <script src="./script.js"></script>
+    <script src="./script-sistema.js"></script>
+  </body>
+</html>

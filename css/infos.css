@@ -1,0 +1,77 @@
+.info {
+  margin-top: 50px;
+}
+
+.infos {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 50px;
+}
+
+.infos li {
+  position: relative;
+  background: #112240;
+  width: 200px;
+  height: 150px;
+  padding: 20px;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+/* brilho totalmente difuso e contínuo */
+.infos li::before {
+  content: "";
+  position: absolute;
+  top: -50%;
+  left: -200%;
+  width: 400%;
+  height: 200%;
+  background: radial-gradient(
+    circle at center,
+    rgba(255, 255, 255, 0.12) 0%,
+    rgba(255, 255, 255, 0.1) 20%,
+    rgba(255, 255, 255, 0.3) 40%,
+    rgba(255, 255, 255, 0) 80%
+  );
+  filter: blur(20px);
+  mix-blend-mode: soft-light;
+  animation: shine 6s infinite ease-in-out;
+}
+
+@keyframes shine {
+  0% {
+    transform: translateX(-50%) rotate(10deg);
+  }
+  50% {
+    transform: translateX(50%) rotate(10deg);
+  }
+  100% {
+    transform: translateX(150%) rotate(10deg);
+  }
+}
+
+.info li h1 {
+  font-size: 1.25rem;
+  color: #fff;
+  margin-top: 20px
+}
+
+.info li p {
+  margin-top: 5px;
+  color: #FFF;
+}
+
+.info li span {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #3e84fc;
+}
+
+.info li.destaque {
+  background: #1E90FF;
+}
+
+.info li.destaque span {
+  color: #112240;
+}

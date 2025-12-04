@@ -1,0 +1,26 @@
+.controle-alarme {
+  margin-top: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+
+.controle-alarme button {
+  width: 200px;
+  height: 45px;
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  background: #1e1e1e;
+  color: #fff;
+  font-weight: 600;
+  box-shadow: 0 0 4px 2px rgba(26, 54, 82, 0.1);
+  cursor: pointer;
+}
+
+.controle-alarme button:hover {
+  background: rgb(188, 202, 219);
+  box-shadow: 0 0 4px 2px rgb(138, 132, 132);
+  transition: .2s;
+}

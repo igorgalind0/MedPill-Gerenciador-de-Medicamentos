@@ -1,0 +1,49 @@
+.header {
+  margin-top: 50px;
+  text-align: center;
+}
+
+.header img {
+  width: 250px;
+  margin-bottom: 20px;
+}
+
+.header h1 {
+  font-size: 2rem;
+  color: #EAF2FF;
+  border-bottom: 1px solid #EAF2FF;
+  margin-bottom: 20px;
+}
+
+.header .status {
+  margin-top: 20px;
+  font-size: 1rem;
+  border: 2px solid rgb(23, 76, 138);
+  border-radius: 30px;
+  padding: 5px 20px;
+  color: #9BB7D4;
+  background: #102A4C;
+  display: inline-block;
+}
+
+.header .element-status {
+  background: rgb(0, 255, 0);
+  width: 10px;
+  height: 10px;
+  display: inline-block;
+  margin-left: 5px;
+  border-radius: 50%;
+  box-shadow: 0 0 4px 2px rgb(0, 255, 0);
+  animation: pulseSize 2s infinite ease-in-out;
+}
+
+@keyframes pulseSize {
+  0%, 100% {
+    transform: scale(1);
+    box-shadow: 0 0 4px 2px rgba(0, 255, 0, 0.4);
+  }
+  50% {
+    transform: scale(1.2);
+    box-shadow: 0 0 6px 3px rgba(0, 255, 0, 0.6);
+  }
+}
